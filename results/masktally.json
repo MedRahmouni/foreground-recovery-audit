@@ -1,0 +1,222 @@
+{
+  "primary": {
+    "status": "feasible",
+    "termination": "complete",
+    "used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "unresolved": [],
+    "warnings": [],
+    "method": "integer box search with exact forward checks",
+    "bounds": {
+      "tp": [
+        0,
+        0
+      ],
+      "fp": [
+        0,
+        10108
+      ],
+      "fn": [
+        588011,
+        618393
+      ],
+      "tn": [
+        202133607,
+        202153881
+      ],
+      "prevalence": [
+        "588011/202752000",
+        "206131/67584000"
+      ]
+    }
+  },
+  "defined": {
+    "status": "feasible",
+    "termination": "complete",
+    "used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "unresolved": [],
+    "warnings": [],
+    "method": "integer box search with exact forward checks",
+    "bounds": {
+      "tp": [
+        0,
+        0
+      ],
+      "fp": [
+        1,
+        10108
+      ],
+      "fn": [
+        588011,
+        618392
+      ],
+      "tn": [
+        202133607,
+        202153881
+      ],
+      "prevalence": [
+        "588011/202752000",
+        "77299/25344000"
+      ]
+    }
+  },
+  "half_up": {
+    "status": "feasible",
+    "termination": "complete",
+    "used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "unresolved": [],
+    "warnings": [],
+    "method": "integer box search with exact forward checks",
+    "bounds": {
+      "tp": [
+        0,
+        0
+      ],
+      "fp": [
+        0,
+        10108
+      ],
+      "fn": [
+        588011,
+        618393
+      ],
+      "tn": [
+        202133607,
+        202153881
+      ],
+      "prevalence": [
+        "588011/202752000",
+        "206131/67584000"
+      ]
+    }
+  },
+  "standard": {
+    "status": "feasible",
+    "termination": "complete",
+    "used": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "unresolved": [],
+    "warnings": [],
+    "method": "integer box search with exact forward checks",
+    "bounds": {
+      "tp": [
+        0,
+        0
+      ],
+      "fp": [
+        0,
+        10108
+      ],
+      "fn": [
+        588011,
+        618393
+      ],
+      "tn": [
+        202133607,
+        202153881
+      ],
+      "prevalence": [
+        "588011/202752000",
+        "206131/67584000"
+      ]
+    }
+  },
+  "truncate": {
+    "status": "feasible",
+    "termination": "complete",
+    "used": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "unresolved": [],
+    "warnings": [],
+    "method": "integer box search with exact forward checks",
+    "bounds": {
+      "tp": [
+        0,
+        0
+      ],
+      "fp": [
+        0,
+        0
+      ],
+      "fn": [
+        587981,
+        608256
+      ],
+      "tn": [
+        202143744,
+        202164019
+      ],
+      "prevalence": [
+        "587981/202752000",
+        "3/1000"
+      ]
+    }
+  },
+  "truncate_adjusted": {
+    "status": "impossible",
+    "termination": "empty",
+    "used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "unresolved": [],
+    "warnings": [],
+    "method": "integer box search with exact forward checks",
+    "bounds": {
+      "tp": [
+        null,
+        null
+      ],
+      "fp": [
+        null,
+        null
+      ],
+      "fn": [
+        null,
+        null
+      ],
+      "tn": [
+        null,
+        null
+      ],
+      "prevalence": [
+        null,
+        null
+      ]
+    }
+  }
+}

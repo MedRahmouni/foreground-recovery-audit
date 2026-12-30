@@ -1,0 +1,8 @@
+Foreground Recovery in Volumetric Brain Segmentation: Archived Experimental Data, Mathematical Audits and Reproducibility Materials
+Version 1.0.0
+Mohammed Rahmouni-Hassani, Mohammed Ouanan and Brahim Aksasse
+
+The rendered PDF includes subsets of the DejaVu fonts supplied with
+Matplotlib. The font notice is in LICENSES/DejaVu.txt.
+MaskTally 1.0.0 and other dependencies are installed separately.
+The source imaging collection cited in docs/references.md is excluded from this archive.

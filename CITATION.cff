@@ -1,0 +1,38 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this dataset and cite MaskTally separately when using the retrospective audit.",
+  "title": "Foreground Recovery in Volumetric Brain Segmentation: Archived Experimental Data, Mathematical Audits and Reproducibility Materials",
+  "type": "dataset",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "family-names": "Rahmouni-Hassani",
+      "given-names": "Mohammed",
+      "affiliation": "Faculty of Sciences, Moulay Ismail University, Meknes, Morocco",
+      "orcid": "https://orcid.org/0009-0001-3369-2459"
+    },
+    {
+      "family-names": "Ouanan",
+      "given-names": "Mohammed",
+      "affiliation": "Faculty of Sciences, Moulay Ismail University, Meknes, Morocco",
+      "orcid": "https://orcid.org/0000-0001-7478-167X"
+    },
+    {
+      "family-names": "Aksasse",
+      "given-names": "Brahim",
+      "affiliation": "Faculty of Sciences, Moulay Ismail University, Meknes, Morocco",
+      "orcid": "https://orcid.org/0000-0001-5725-7745"
+    }
+  ],
+  "license": [
+    "Apache-2.0",
+    "CC-BY-4.0"
+  ],
+  "keywords": [
+    "segmentation",
+    "reproducibility",
+    "rounding",
+    "medical imaging"
+  ],
+  "abstract": "This experimental results dataset contains 17 archived training epochs with 102 verified measurements, aggregate segmentation evaluation metrics and experimental configuration records. The retrospective analysis provides mathematical feasibility bounds, derived analytical tables and reproducible scientific figures. Supporting Python scripts and an executable notebook regenerate the analysis from the aggregate records. No raw medical images, patient information, segmentation masks or model weights are distributed."
+}

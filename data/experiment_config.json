@@ -1,0 +1,24 @@
+{
+  "model": "3D U-Net",
+  "trainable": 5599713,
+  "arrays": 110,
+  "training": 88,
+  "validation": 22,
+  "validation_fraction": 0.2,
+  "seed": 42,
+  "grid": [
+    240,
+    240,
+    160
+  ],
+  "batch": 2,
+  "optimizer": "Adam",
+  "loss": "binary cross-entropy",
+  "cap": 20,
+  "patience": 5,
+  "selection": "minimum validation loss",
+  "evaluation": "reused validation",
+  "threshold": "> 0.50",
+  "specificity_epsilon": "1e-8",
+  "case_dice_epsilon": "1e-5"
+}

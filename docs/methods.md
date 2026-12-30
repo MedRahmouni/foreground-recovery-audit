@@ -1,0 +1,13 @@
+# Saved observations and scope
+
+The primary archive records a single 3D U-Net. Sorting image and label paths separately establishes positional pairing only. The procedure standardizes each whole image, clips to ±5, selects channel zero, transposes to depth first and centrally pads or crops to 240 × 240 × 160. Positive mask values become foreground. Tensor axes supply no physical spacing. The split fraction and seed with 110 inputs imply 88 training and 22 validation arrays, consistent with 44 and 11 batches of two. Batch counts alone cannot identify the files. The same validation arrays selected the checkpoint and supplied the evaluation.
+
+Figure 1 shows all 17 completed epochs for this run. Each plotted coordinate comes from the matching epoch and raw loss or Dice column in the [history](../data/training_history.csv). Continuous Dice flattens each batch and adds 0.00001 to numerator and denominator. Training and validation are logged summaries, with no replicate uncertainty available. The original manuscript stacked grayscale panels. This rendering uses adjacent panels, shapes and line styles with rings at the two validation extrema. Loss 0.0114835463 displays as 0.0115 in the epoch log and 0.01148 in the checkpoint message. The peak at epoch 16 was not the restored model.
+
+Table I expands the printed protocol with scorer settings. Table II transcribes all six displays from saved output checked against the associated text record. The first evaluation cell thresholds strictly above 0.50. The next reuses that binary array, even when it recomputes probabilities. Its inclusive fallback requires absence of the binary variable. Equality at 0.50 cannot be assessed. Per-volume Dice uses (2TP + 0.00001)/(2TP + FP + FN + 0.00001), then an unweighted mean. Pooled precision, recall and F1 use zero for undefined ratios. Specificity adds 0.00000001 to its denominator.
+
+## Later evidence
+
+The manuscript described a limited metadata check of 100 pairs. A later local comparison recovered conversion code and checked 110 pairs against one MRI-described source archive. All 110 of 110 images and 110 of 110 masks agreed elementwise across 3,929 paired slices. This establishes present file correspondence. No dated ordered manifest linked those arrays to the run. Neither directory terminology nor the source description verifies historical modality. No split reconstruction, training, inference, independent testing, subject linkage, ethical approval or reuse permission is implied. Other experiment streams and prior notebook variants were excluded.
+
+Without predictions, labels linked to the run and unrounded case counts, individual errors, failure causes, threshold alternatives and performance on new subjects remain unknown.

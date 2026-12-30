@@ -1,0 +1,7 @@
+# Local reproduction
+
+Use CPython 3.14 in a clean environment. From the complete directory run `python -m venv .venv`. Activate with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in a POSIX shell. Install with `python -m pip install -r requirements.txt` and check with `python -m pip check`. Run `python reproduce.py` and `python -m unittest discover -s tests`. Use default Python assertion settings. The script regenerates results, tables and figures from data. No GPU or network service is used.
+
+For notebooks install ipykernel==7.4.0 and nbclient==0.11.0 in a compatible Jupyter environment. Run all cells from the repository or notebooks directory. In Colab place the complete folder named foreground-recovery-audit under the working directory and install its requirements in a compatible runtime before execution.
+
+Windows CPython 3.14.0 was tested. Linux and Colab remain untested. Font availability and backend versions can change rendering. Compare CSV cells and JSON values before comparing bytes. SVG IDs and the rendering timestamp use fixed values for repeatability. The timestamp is not a publication date. PNG uses 320 dpi. PDF embeds TrueType fonts. SVG preserves text. LaTeX fragments need graphicx. Use the matching CSV names and captions from the fragments. Verify the original checksums.sha256 before running, since regenerating files on a different host may change bytes.

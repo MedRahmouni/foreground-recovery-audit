@@ -1,0 +1,38 @@
+{
+  "title": "Foreground Recovery in Volumetric Brain Segmentation: Archived Experimental Data, Mathematical Audits and Reproducibility Materials",
+  "upload_type": "dataset",
+  "description": "<p>This experimental results dataset contains 17 archived training epochs with 102 verified measurements, aggregate segmentation evaluation metrics and experimental configuration records.</p><p>The retrospective analysis provides mathematical feasibility bounds, derived analytical tables and reproducible scientific figures. Supporting Python scripts and an executable notebook regenerate the analysis from the aggregate records. MaskTally 1.0.0 was used retrospectively. Validation also guided checkpoint selection. Historical training-file identity remains unverified.</p><p>No raw medical images, patient information, segmentation masks or model weights are distributed.</p><p>Apache-2.0 covers supporting software. CC BY 4.0 covers original text and figures. Aggregate records are separately licensed under CC BY 4.0. See LICENSE for scope.</p>",
+  "keywords": [
+    "segmentation",
+    "reproducibility",
+    "medical imaging",
+    "rounding"
+  ],
+  "creators": [
+    {
+      "name": "Rahmouni-Hassani, Mohammed",
+      "affiliation": "Faculty of Sciences, Moulay Ismail University, Meknes, Morocco",
+      "orcid": "0009-0001-3369-2459"
+    },
+    {
+      "name": "Ouanan, Mohammed",
+      "affiliation": "Faculty of Sciences, Moulay Ismail University, Meknes, Morocco",
+      "orcid": "0000-0001-7478-167X"
+    },
+    {
+      "name": "Aksasse, Brahim",
+      "affiliation": "Faculty of Sciences, Moulay Ismail University, Meknes, Morocco",
+      "orcid": "0000-0001-5725-7745"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25801466",
+      "relation": "requires",
+      "scheme": "doi"
+    }
+  ],
+  "access_right": "open",
+  "license": "other-open",
+  "notes": "Version 1.0.0. See CITATION.cff for structured version and LICENSE for component terms."
+}

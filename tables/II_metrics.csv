@@ -1,0 +1,7 @@
+Metric,Display,Reduction
+dice,0.0000,case_mean
+accuracy,0.9970,pooled
+precision,0.0000,pooled
+sensitivity,0.0000,pooled
+specificity,1.0000,pooled
+f1,0.0000,pooled
