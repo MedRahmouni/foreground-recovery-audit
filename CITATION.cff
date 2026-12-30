@@ -34,5 +34,9 @@
     "rounding",
     "medical imaging"
   ],
-  "abstract": "This experimental results dataset contains 17 archived training epochs with 102 verified measurements, aggregate segmentation evaluation metrics and experimental configuration records. The retrospective analysis provides mathematical feasibility bounds, derived analytical tables and reproducible scientific figures. Supporting Python scripts and an executable notebook regenerate the analysis from the aggregate records. No raw medical images, patient information, segmentation masks or model weights are distributed."
+  "abstract": "This experimental results dataset contains 17 archived training epochs with 102 verified measurements, aggregate segmentation evaluation metrics and experimental configuration records. The retrospective analysis provides mathematical feasibility bounds, derived analytical tables and reproducible scientific figures. Supporting Python scripts and an executable notebook regenerate the analysis from the aggregate records. No raw medical images, patient information, segmentation masks or model weights are distributed.",
+  "doi": "10.5281/zenodo.25810474",
+  "date-released": "2026-12-30",
+  "repository-code": "https://github.com/MedRahmouni/foreground-recovery-audit",
+  "url": "https://zenodo.org/records/25810474"
 }

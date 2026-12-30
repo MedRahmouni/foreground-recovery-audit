@@ -2,6 +2,9 @@
 
 **Dataset · Version 1.0.0**
 
+Version 1.0.0 [![DOI 10.5281/zenodo.25810474](https://zenodo.org/badge/DOI/10.5281/zenodo.25810474.svg)](https://doi.org/10.5281/zenodo.25810474)  
+All versions [![DOI 10.5281/zenodo.25810473](https://zenodo.org/badge/DOI/10.5281/zenodo.25810473.svg)](https://doi.org/10.5281/zenodo.25810473)
+
 This experimental results dataset contains 17 archived training epochs with 102 verified measurements, aggregate segmentation evaluation metrics and experimental configuration records. The measurements cover loss, accuracy and soft Dice for training and validation at each epoch.
 
 The retrospective analysis provides mathematical feasibility bounds, derived analytical tables and reproducible scientific figures. Supporting Python scripts and an executable notebook regenerate the analysis from the aggregate records.
@@ -28,7 +31,7 @@ The saved validation set also guided selection. These results cannot establish i
 
 ## Cite the dataset
 
-Rahmouni-Hassani, M., Ouanan, M., & Aksasse, B. (n.d.). *Foreground Recovery in Volumetric Brain Segmentation: Archived Experimental Data, Mathematical Audits and Reproducibility Materials* (Version 1.0.0) [Dataset].
+Rahmouni-Hassani, M., Ouanan, M., & Aksasse, B. (2026). *Foreground recovery in volumetric brain segmentation: Archived experimental data, mathematical audits and reproducibility materials* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25810474
 
 ## Attribution
 

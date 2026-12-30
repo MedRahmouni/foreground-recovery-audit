@@ -34,5 +34,7 @@
   ],
   "access_right": "open",
   "license": "other-open",
-  "notes": "Version 1.0.0. See CITATION.cff for structured version and LICENSE for component terms."
+  "notes": "Version 1.0.0. See CITATION.cff for structured version and LICENSE for component terms.",
+  "doi": "10.5281/zenodo.25810474",
+  "publication_date": "2026-12-30"
 }
